@@ -9,3 +9,7 @@ variable "project_name" {
 variable "notification_email" {
   description = "Email for SNS alerts"
 }
+
+variable "github_repo" {
+  description = "GitHub repository in format owner/repo"
+}

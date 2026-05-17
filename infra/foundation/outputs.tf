@@ -9,3 +9,7 @@ output "cloudwatch_log_group_name" {
 output "sns_topic_arn" {
   value = aws_sns_topic.alerts.arn
 }
+
+output "github_actions_role_arn" {
+  value = aws_iam_role.github_actions.arn
+}
